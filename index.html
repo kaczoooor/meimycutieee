@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Become My Wife?</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #fff2f2;
+            color: #ff1a1a;
+            padding: 20px;
+            position: relative;
+            height: 100vh;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            background-color: #ff1a1a;
+            color: white;
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 10px;
+        }
+
+        .button:hover {
+            background-color: #e60000;
+        }
+
+        .image {
+            width: 300px;
+            margin: 20px 0;
+        }
+
+        #noButton {
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- GIF przytulanie -->
+    <img src="bear.gif" class="image" alt="Hug GIF">
+
+    <h1>Will you become my wife?</h1>
+
+    <button class="button" onclick="window.location.href='page2.html'">Yes!</button>
+    <button class="button" id="noButton" onclick="moveNoButton()">No... ;<</button>
+
+    <script>
+        function moveNoButton() {
+            // Losowanie nowej pozycji dla przycisku "No"
+            var randomX = Math.floor(Math.random() * (window.innerWidth - 200)); // 200 to szerokość przycisku
+            var randomY = Math.floor(Math.random() * (window.innerHeight - 100)); // 100 to wysokość przycisku
+
+            // Ustawienie nowej pozycji
+            var button = document.getElementById('noButton');
+            button.style.left = randomX + 'px';
+            button.style.top = randomY + 'px';
+        }
+    </script>
+
+</body>
+</html>
